@@ -1,6 +1,6 @@
 # arc_headlook
 
-Turn your character's head with the mouse. Look at the camera for a photo, glance at someone next to you, or look away during a scene.
+Free FiveM script that lets players turn their character's head with the mouse. Look at the camera for photos, glance at someone next to you, or lock your head in place during roleplay scenes. Standalone: works with ESX, QBCore, Qbox or no framework.
 
 ## Features
 
